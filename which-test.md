@@ -73,5 +73,3 @@ Answer 3 questions, then find your row below.
 ---
 
 **Next:** [How to write each result in APA style](apa-results-templates.md) · [Run the test in R](https://github.com/BiostatHelper/free-stats-r-examples)
-
-Prefer a 1-page PDF? Free: [Which Statistical Test? chooser + APA sentences](https://shopifea.gumroad.com/l/free-which-statistical-test?utm_source=github)

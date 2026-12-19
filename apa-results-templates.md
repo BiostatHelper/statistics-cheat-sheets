@@ -84,5 +84,4 @@ Avoid: "the groups were the same", "the treatment had no effect", "a trend towar
 
 ---
 
-**Run the test and get the sentence automatically:** [free R examples](https://github.com/BiostatHelper/free-stats-r-examples) · [12 tests in R + SPSS, free](https://shopifea.gumroad.com/l/thesis-statistics-r-spss-templates?utm_source=github)
-**Word templates for a thesis results chapter:** [Thesis Statistics Reporting Kit, free](https://shopifea.gumroad.com/l/thesis-statistics-reporting-kit?utm_source=github)
+**Run the test and get the sentence automatically:** [free R examples](https://github.com/BiostatHelper/free-stats-r-examples)
